@@ -20,7 +20,7 @@
 
 **Coding from Dhaka, Bangladesh** 🇧🇩
 
-Today is Wednesday, 2 December at 06:54 Bangladesh Standard Time | Weather: **19°C, haze** <img src="https://openweathermap.org/img/w/50d.png" width="25" alt="weather"/> | 🌅 Sunrise: 06:24 | 🌇 Sunset: 17:11
+Today is Thursday, 3 December at 07:26 Bangladesh Standard Time | Weather: **18°C, mist** <img src="https://openweathermap.org/img/w/50d.png" width="25" alt="weather"/> | 🌅 Sunrise: 06:25 | 🌇 Sunset: 17:11
 
 ---
 
